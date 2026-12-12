@@ -1,0 +1,8 @@
+sql/
+├── 01_setup.sql
+├── 02_raw_tables.sql
+├── 03_data_loading.sql
+├── 04_validations.sql
+├── 05_staging.sql
+├── 06_country_transformations.sql
+└── 07_json_processing.sql
