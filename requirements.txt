@@ -1,2 +1,2 @@
-snowflake-connector-python
-pytest
+snowflake-connector-python>=4.2,<6
+pytest>=8,<10
